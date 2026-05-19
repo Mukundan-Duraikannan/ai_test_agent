@@ -1,0 +1,16 @@
+groq
+python-dotenv
+pydantic
+requests
+httpx
+tqdm
+
+faiss-cpu
+sentence-transformers
+langchain
+langchain_groq
+langchain-community
+langchain
+pypdf
+numpy
+langchain-text-splitters

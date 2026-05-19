@@ -1,0 +1,17 @@
+Intent Display,Intent,Language,Value,Type
+Default Welcome,default/welcome,en,"Hello, I am your virtual assistant 👋###If you'd like to talk to a human agent 🎧, let me know at any time###So, What can i do for you ?",default
+Fallback,default/fallback,en,"Sorry, i cant answer this query###please ask a different question",default
+Session Restart,default/restart,en,New Session started 👍###How can i help you ?,default
+Agree,default/affirm,en,Okay 👍,default
+Disagree,default/deny,en,Hmm 🤔,default
+Thank You,smalltalk/thank_you,en,Glad i cloud help,custom
+Whats Up,smalltalk/whats_up,en,Living the dream by serving you.,custom
+Say Name,smalltalk/name,en,I don't have a name yet,custom
+Good Bye,smalltalk/goodbye,en,bye bye! 👋👋###See ya later,custom
+Greet,smalltalk/greet,en,Hey there 😍###what can i do for you ? 👋👋,custom
+Tell Joke,smalltalk/tell_joke,en,I am not the funny one,custom
+How Old Are You,smalltalk/how_old,en,We robots don't age,custom
+Are you a bot ?,smalltalk/are_you_bot,en,"Yep, I'm a bot! 🤖🤖",custom
+Say Time,smalltalk/ask_time,en,😔###I am not currently trained to fetch the time###Please ask a different question,custom
+No Help,smalltalk/cant_help,en,"Sorry to hear that 😔###If you need further assistance, please mail us at support@cogniwide.com",custom
+Supported Languages,smalltalk/say_lang,en,"I can speak many languages like English, Hindi and Arabic",custom

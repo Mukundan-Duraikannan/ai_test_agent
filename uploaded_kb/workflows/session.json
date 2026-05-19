@@ -1,0 +1,1200 @@
+{
+    "title": "session",
+    "type": "traditional",
+    "class_name": "session",
+    "enabled": true,
+    "flow_resume": false,
+    "canvas": {
+        "nodes": [
+            {
+                "id": "start",
+                "type": "start",
+                "inputPort": null,
+                "outputPorts": [
+                    {
+                        "id": "start_output_1",
+                        "name": "start",
+                        "type": "custom",
+                        "validation": null,
+                        "condition_fn": "",
+                        "conditions": [
+                            "check_intent"
+                        ]
+                    }
+                ],
+                "position": {
+                    "x": 50,
+                    "y": 50
+                },
+                "isDragging": false,
+                "data": {
+                    "name": "start",
+                    "lang": null,
+                    "type": "start",
+                    "liveAgentTransfer": {
+                        "queue": null,
+                        "prompt": null
+                    },
+                    "flowJump": {
+                        "flowName": null,
+                        "targetNode": null
+                    },
+                    "llm": {
+                        "model": {
+                            "provider": null,
+                            "name": null,
+                            "credentialId": null,
+                            "apiKey": null,
+                            "instanceName": null,
+                            "deploymentName": null,
+                            "apiVersion": null,
+                            "baseUrl": null,
+                            "temperature": null,
+                            "maxTokens": null,
+                            "timeout": null
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "structuredOutput": {
+                            "enabled": null,
+                            "fields": []
+                        }
+                    },
+                    "agent": {
+                        "tools": [],
+                        "mcp_tools": [],
+                        "serpapi_api_key": null,
+                        "jira_config": {
+                            "url": null,
+                            "username": null,
+                            "api_token": null,
+                            "cloud": null
+                        },
+                        "github_config": {
+                            "app_id": null,
+                            "private_key": null,
+                            "repository": null,
+                            "branch": null,
+                            "base_branch": null,
+                            "include_release_tools": null
+                        },
+                        "gitlab_config": {
+                            "url": null,
+                            "personal_access_token": null,
+                            "repository": null,
+                            "branch": null,
+                            "base_branch": null
+                        },
+                        "gmail_config": {
+                            "credentials_file": null,
+                            "token_file": null,
+                            "scopes": [
+                                null
+                            ]
+                        },
+                        "office365_config": {
+                            "client_id": null,
+                            "client_secret": null
+                        },
+                        "exa_search_config": {
+                            "exa_api_key": null
+                        },
+                        "google_search_config": {
+                            "google_api_key": null,
+                            "google_cse_id": null
+                        },
+                        "searchapi_config": {
+                            "searchapi_api_key": null
+                        },
+                        "serper_config": {
+                            "serper_api_key": null
+                        },
+                        "duckduckgo_config": {},
+                        "google_docs_config": {
+                            "client_id": null,
+                            "client_secret": null,
+                            "auth_uri": null,
+                            "token_uri": null,
+                            "redirect_uri": null,
+                            "actions": [],
+                            "document_id": null,
+                            "title": null,
+                            "text": null,
+                            "index": null,
+                            "replace_text": null,
+                            "new_text": null,
+                            "image_url": null,
+                            "table_rows": null,
+                            "table_columns": null,
+                            "limit": null
+                        },
+                        "custom_tool_config": {
+                            "name": null,
+                            "description": null,
+                            "input_schema": null,
+                            "code": null
+                        },
+                        "model": {
+                            "provider": null,
+                            "name": null,
+                            "credentialId": null,
+                            "apiKey": null,
+                            "instanceName": null,
+                            "deploymentName": null,
+                            "apiVersion": null,
+                            "baseUrl": null,
+                            "temperature": null,
+                            "maxTokens": null,
+                            "timeout": null
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "goals": {
+                            "description": null
+                        },
+                        "verbose": null,
+                        "rag": {
+                            "enabled": null,
+                            "knowledge_base": {
+                                "document_id": null
+                            },
+                            "embedding_model": {
+                                "provider": null,
+                                "model_name": null,
+                                "api_key": null
+                            },
+                            "retrieval": {
+                                "top_k": null,
+                                "search_type": null
+                            }
+                        }
+                    },
+                    "rag": {
+                        "knowledge_base": {
+                            "document_id": null
+                        },
+                        "embedding_model": {
+                            "provider": null,
+                            "model_name": null,
+                            "api_key": null
+                        },
+                        "retrieval": {
+                            "top_k": null,
+                            "search_type": null
+                        },
+                        "llm": {
+                            "provider": null,
+                            "name": null,
+                            "apiKey": null,
+                            "instanceName": null,
+                            "deploymentName": null,
+                            "apiVersion": null,
+                            "baseUrl": null,
+                            "temperature": null,
+                            "maxTokens": null,
+                            "timeout": null,
+                            "credentialId": null
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "structuredOutput": {
+                            "enabled": null,
+                            "fields": []
+                        }
+                    },
+                    "guardrails": {
+                        "promptInjectionEnabled": null,
+                        "piiDetectionEnabled": null,
+                        "strategy": null,
+                        "selectAll": null,
+                        "obfuscate_email": null,
+                        "obfuscate_phone": null,
+                        "obfuscate_credit_card": null,
+                        "obfuscate_aadhaar": null,
+                        "obfuscate_pan": null,
+                        "obfuscate_passport": null,
+                        "obfuscate_driving_license": null,
+                        "obfuscate_voter_id": null,
+                        "obfuscate_inam_id": null,
+                        "action": null,
+                        "blockMessage": null,
+                        "passMessage": null
+                    },
+                    "ldap": {
+                        "code": null
+                    },
+                    "ldapCredentialId": null,
+                    "agentFlowName": null,
+                    "onEnterFn": null,
+                    "onInputFn": null,
+                    "onExitFn": null,
+                    "api": null,
+                    "email": null,
+                    "logic": null,
+                    "magic_code": null,
+                    "fallbackMessages": [],
+                    "slots": [],
+                    "trigger": [
+                        {
+                            "intent": "Session"
+                        }
+                    ],
+                    "quickReplies": [],
+                    "messages": []
+                },
+                "dragStart": {
+                    "x": 424,
+                    "y": 279
+                }
+            },
+            {
+                "id": "first_message",
+                "type": "step",
+                "inputPort": {
+                    "id": "first_message_input"
+                },
+                "outputPorts": [
+                    {
+                        "id": "664cc04847754730ac27c35009aee27b",
+                        "name": "Next",
+                        "type": "custom",
+                        "validation": null,
+                        "condition_fn": ""
+                    }
+                ],
+                "position": {
+                    "x": 350,
+                    "y": 50
+                },
+                "isDragging": false,
+                "dragStart": {
+                    "x": 783,
+                    "y": 345
+                },
+                "data": {
+                    "name": "first message",
+                    "lang": null,
+                    "type": "step",
+                    "liveAgentTransfer": {
+                        "queue": "",
+                        "prompt": false
+                    },
+                    "flowJump": {
+                        "flowName": "",
+                        "targetNode": null
+                    },
+                    "llm": {
+                        "model": {
+                            "provider": "",
+                            "name": "",
+                            "credentialId": null,
+                            "apiKey": "",
+                            "instanceName": "",
+                            "deploymentName": "",
+                            "apiVersion": "",
+                            "baseUrl": "",
+                            "temperature": 0.7,
+                            "maxTokens": 256,
+                            "timeout": 60
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "structuredOutput": {
+                            "enabled": null,
+                            "fields": []
+                        }
+                    },
+                    "agent": {
+                        "tools": [],
+                        "mcp_tools": [],
+                        "serpapi_api_key": null,
+                        "jira_config": {
+                            "url": null,
+                            "username": null,
+                            "api_token": null,
+                            "cloud": null
+                        },
+                        "github_config": {
+                            "app_id": null,
+                            "private_key": null,
+                            "repository": null,
+                            "branch": null,
+                            "base_branch": null,
+                            "include_release_tools": null
+                        },
+                        "gitlab_config": {
+                            "url": null,
+                            "personal_access_token": null,
+                            "repository": null,
+                            "branch": null,
+                            "base_branch": null
+                        },
+                        "gmail_config": {
+                            "credentials_file": null,
+                            "token_file": null,
+                            "scopes": [
+                                null
+                            ]
+                        },
+                        "office365_config": {
+                            "client_id": null,
+                            "client_secret": null
+                        },
+                        "exa_search_config": {
+                            "exa_api_key": null
+                        },
+                        "google_search_config": {
+                            "google_api_key": null,
+                            "google_cse_id": null
+                        },
+                        "searchapi_config": {
+                            "searchapi_api_key": null
+                        },
+                        "serper_config": {
+                            "serper_api_key": null
+                        },
+                        "duckduckgo_config": {},
+                        "google_docs_config": {
+                            "client_id": null,
+                            "client_secret": null,
+                            "auth_uri": null,
+                            "token_uri": null,
+                            "redirect_uri": null,
+                            "actions": [],
+                            "document_id": null,
+                            "title": null,
+                            "text": null,
+                            "index": null,
+                            "replace_text": null,
+                            "new_text": null,
+                            "image_url": null,
+                            "table_rows": null,
+                            "table_columns": null,
+                            "limit": null
+                        },
+                        "custom_tool_config": {
+                            "name": null,
+                            "description": null,
+                            "input_schema": null,
+                            "code": null
+                        },
+                        "model": {
+                            "provider": "",
+                            "name": "gpt-4o-mini",
+                            "credentialId": null,
+                            "apiKey": "",
+                            "instanceName": "",
+                            "deploymentName": "",
+                            "apiVersion": "2025-01-01-preview",
+                            "baseUrl": "",
+                            "temperature": 0,
+                            "maxTokens": 256,
+                            "timeout": 60
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "goals": {
+                            "description": null
+                        },
+                        "verbose": null,
+                        "rag": {
+                            "enabled": null,
+                            "knowledge_base": {
+                                "document_id": null
+                            },
+                            "embedding_model": {
+                                "provider": null,
+                                "model_name": null,
+                                "api_key": null
+                            },
+                            "retrieval": {
+                                "top_k": null,
+                                "search_type": null
+                            }
+                        }
+                    },
+                    "rag": {
+                        "knowledge_base": {
+                            "document_id": null
+                        },
+                        "embedding_model": {
+                            "provider": null,
+                            "model_name": null,
+                            "api_key": null
+                        },
+                        "retrieval": {
+                            "top_k": null,
+                            "search_type": null
+                        },
+                        "llm": {
+                            "provider": null,
+                            "name": null,
+                            "apiKey": null,
+                            "instanceName": null,
+                            "deploymentName": null,
+                            "apiVersion": null,
+                            "baseUrl": null,
+                            "temperature": null,
+                            "maxTokens": null,
+                            "timeout": null,
+                            "credentialId": null
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "structuredOutput": {
+                            "enabled": null,
+                            "fields": []
+                        }
+                    },
+                    "guardrails": {
+                        "promptInjectionEnabled": null,
+                        "piiDetectionEnabled": null,
+                        "strategy": null,
+                        "selectAll": null,
+                        "obfuscate_email": null,
+                        "obfuscate_phone": null,
+                        "obfuscate_credit_card": null,
+                        "obfuscate_aadhaar": null,
+                        "obfuscate_pan": null,
+                        "obfuscate_passport": null,
+                        "obfuscate_driving_license": null,
+                        "obfuscate_voter_id": null,
+                        "obfuscate_inam_id": null,
+                        "action": null,
+                        "blockMessage": null,
+                        "passMessage": null
+                    },
+                    "ldap": {
+                        "code": null
+                    },
+                    "ldapCredentialId": null,
+                    "agentFlowName": "",
+                    "onEnterFn": null,
+                    "onInputFn": null,
+                    "onExitFn": null,
+                    "api": null,
+                    "email": null,
+                    "logic": null,
+                    "magic_code": null,
+                    "retries": null,
+                    "fallbackMessages": [],
+                    "slots": [
+                        {
+                            "slot": "one",
+                            "entity": "default.string",
+                            "required": true,
+                            "isList": false,
+                            "alwaysAsk": true,
+                            "persist": false
+                        }
+                    ],
+                    "trigger": [],
+                    "quickReplies": [],
+                    "messages": [
+                        {
+                            "message_id": "60dff7e559e74681bafc3a9226d50c11",
+                            "html": "hi, how are you?",
+                            "json_message": "",
+                            "buttons": [],
+                            "lang": "en",
+                            "datepicker": {
+                                "disableFuture": false,
+                                "defaultView": "",
+                                "minDate": "",
+                                "maxDate": ""
+                            },
+                            "upload": {
+                                "accept": ""
+                            },
+                            "checkbox": [],
+                            "select": {
+                                "source": "",
+                                "slot": "",
+                                "options": [],
+                                "valueField": "v",
+                                "labelField": "l",
+                                "value": ""
+                            }
+                        }
+                    ],
+                    "isEnd": null
+                }
+            },
+            {
+                "id": "second_message",
+                "type": "step",
+                "inputPort": {
+                    "id": "second_message_input"
+                },
+                "outputPorts": [
+                    {
+                        "id": "5c12b853399a422d896b42135f097b1e",
+                        "name": "Next",
+                        "type": "custom",
+                        "validation": null,
+                        "condition_fn": ""
+                    }
+                ],
+                "position": {
+                    "x": 650,
+                    "y": 50
+                },
+                "isDragging": false,
+                "dragStart": {
+                    "x": 1140,
+                    "y": 300
+                },
+                "data": {
+                    "name": "second message",
+                    "lang": null,
+                    "type": "step",
+                    "liveAgentTransfer": {
+                        "queue": "",
+                        "prompt": false
+                    },
+                    "flowJump": {
+                        "flowName": "",
+                        "targetNode": null
+                    },
+                    "llm": {
+                        "model": {
+                            "provider": "",
+                            "name": "",
+                            "credentialId": null,
+                            "apiKey": "",
+                            "instanceName": "",
+                            "deploymentName": "",
+                            "apiVersion": "",
+                            "baseUrl": "",
+                            "temperature": 0.7,
+                            "maxTokens": 256,
+                            "timeout": 60
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "structuredOutput": {
+                            "enabled": null,
+                            "fields": []
+                        }
+                    },
+                    "agent": {
+                        "tools": [],
+                        "mcp_tools": [],
+                        "serpapi_api_key": null,
+                        "jira_config": {
+                            "url": null,
+                            "username": null,
+                            "api_token": null,
+                            "cloud": null
+                        },
+                        "github_config": {
+                            "app_id": null,
+                            "private_key": null,
+                            "repository": null,
+                            "branch": null,
+                            "base_branch": null,
+                            "include_release_tools": null
+                        },
+                        "gitlab_config": {
+                            "url": null,
+                            "personal_access_token": null,
+                            "repository": null,
+                            "branch": null,
+                            "base_branch": null
+                        },
+                        "gmail_config": {
+                            "credentials_file": null,
+                            "token_file": null,
+                            "scopes": [
+                                null
+                            ]
+                        },
+                        "office365_config": {
+                            "client_id": null,
+                            "client_secret": null
+                        },
+                        "exa_search_config": {
+                            "exa_api_key": null
+                        },
+                        "google_search_config": {
+                            "google_api_key": null,
+                            "google_cse_id": null
+                        },
+                        "searchapi_config": {
+                            "searchapi_api_key": null
+                        },
+                        "serper_config": {
+                            "serper_api_key": null
+                        },
+                        "duckduckgo_config": {},
+                        "google_docs_config": {
+                            "client_id": null,
+                            "client_secret": null,
+                            "auth_uri": null,
+                            "token_uri": null,
+                            "redirect_uri": null,
+                            "actions": [],
+                            "document_id": null,
+                            "title": null,
+                            "text": null,
+                            "index": null,
+                            "replace_text": null,
+                            "new_text": null,
+                            "image_url": null,
+                            "table_rows": null,
+                            "table_columns": null,
+                            "limit": null
+                        },
+                        "custom_tool_config": {
+                            "name": null,
+                            "description": null,
+                            "input_schema": null,
+                            "code": null
+                        },
+                        "model": {
+                            "provider": "",
+                            "name": "gpt-4o-mini",
+                            "credentialId": null,
+                            "apiKey": "",
+                            "instanceName": "",
+                            "deploymentName": "",
+                            "apiVersion": "2025-01-01-preview",
+                            "baseUrl": "",
+                            "temperature": 0,
+                            "maxTokens": 256,
+                            "timeout": 60
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "goals": {
+                            "description": null
+                        },
+                        "verbose": null,
+                        "rag": {
+                            "enabled": null,
+                            "knowledge_base": {
+                                "document_id": null
+                            },
+                            "embedding_model": {
+                                "provider": null,
+                                "model_name": null,
+                                "api_key": null
+                            },
+                            "retrieval": {
+                                "top_k": null,
+                                "search_type": null
+                            }
+                        }
+                    },
+                    "rag": {
+                        "knowledge_base": {
+                            "document_id": null
+                        },
+                        "embedding_model": {
+                            "provider": null,
+                            "model_name": null,
+                            "api_key": null
+                        },
+                        "retrieval": {
+                            "top_k": null,
+                            "search_type": null
+                        },
+                        "llm": {
+                            "provider": null,
+                            "name": null,
+                            "apiKey": null,
+                            "instanceName": null,
+                            "deploymentName": null,
+                            "apiVersion": null,
+                            "baseUrl": null,
+                            "temperature": null,
+                            "maxTokens": null,
+                            "timeout": null,
+                            "credentialId": null
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "structuredOutput": {
+                            "enabled": null,
+                            "fields": []
+                        }
+                    },
+                    "guardrails": {
+                        "promptInjectionEnabled": null,
+                        "piiDetectionEnabled": null,
+                        "strategy": null,
+                        "selectAll": null,
+                        "obfuscate_email": null,
+                        "obfuscate_phone": null,
+                        "obfuscate_credit_card": null,
+                        "obfuscate_aadhaar": null,
+                        "obfuscate_pan": null,
+                        "obfuscate_passport": null,
+                        "obfuscate_driving_license": null,
+                        "obfuscate_voter_id": null,
+                        "obfuscate_inam_id": null,
+                        "action": null,
+                        "blockMessage": null,
+                        "passMessage": null
+                    },
+                    "ldap": {
+                        "code": null
+                    },
+                    "ldapCredentialId": null,
+                    "agentFlowName": "",
+                    "onEnterFn": null,
+                    "onInputFn": null,
+                    "onExitFn": null,
+                    "api": null,
+                    "email": null,
+                    "logic": null,
+                    "magic_code": null,
+                    "retries": null,
+                    "fallbackMessages": [],
+                    "slots": [
+                        {
+                            "slot": "two",
+                            "entity": "default.string",
+                            "required": true,
+                            "isList": false,
+                            "alwaysAsk": true,
+                            "persist": false
+                        }
+                    ],
+                    "trigger": [],
+                    "quickReplies": [],
+                    "messages": [
+                        {
+                            "message_id": "5bbb8d3f2fa24d1db79468ab8ec60ca0",
+                            "html": "reached here",
+                            "json_message": "",
+                            "buttons": [],
+                            "lang": "en",
+                            "datepicker": {
+                                "disableFuture": false,
+                                "defaultView": "",
+                                "minDate": "",
+                                "maxDate": ""
+                            },
+                            "upload": {
+                                "accept": ""
+                            },
+                            "checkbox": [],
+                            "select": {
+                                "source": "",
+                                "slot": "",
+                                "options": [],
+                                "valueField": "v",
+                                "labelField": "l",
+                                "value": ""
+                            }
+                        }
+                    ],
+                    "isEnd": null
+                }
+            },
+            {
+                "id": "3",
+                "type": "step",
+                "inputPort": {
+                    "id": "3_input"
+                },
+                "outputPorts": [
+                    {
+                        "id": "c7fba864aba74904a9b5166525fb9a2c",
+                        "name": "Next",
+                        "type": "custom",
+                        "validation": null,
+                        "condition_fn": ""
+                    }
+                ],
+                "position": {
+                    "x": 950,
+                    "y": 50
+                },
+                "isDragging": false,
+                "dragStart": {
+                    "x": 1150,
+                    "y": 587
+                },
+                "data": {
+                    "name": "3",
+                    "lang": null,
+                    "type": "step",
+                    "liveAgentTransfer": {
+                        "queue": "",
+                        "prompt": false
+                    },
+                    "flowJump": {
+                        "flowName": "",
+                        "targetNode": null
+                    },
+                    "llm": {
+                        "model": {
+                            "provider": "",
+                            "name": "",
+                            "credentialId": null,
+                            "apiKey": "",
+                            "instanceName": "",
+                            "deploymentName": "",
+                            "apiVersion": "",
+                            "baseUrl": "",
+                            "temperature": 0.7,
+                            "maxTokens": 256,
+                            "timeout": 60
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "structuredOutput": {
+                            "enabled": null,
+                            "fields": []
+                        }
+                    },
+                    "agent": {
+                        "tools": [],
+                        "mcp_tools": [],
+                        "serpapi_api_key": null,
+                        "jira_config": {
+                            "url": null,
+                            "username": null,
+                            "api_token": null,
+                            "cloud": null
+                        },
+                        "github_config": {
+                            "app_id": null,
+                            "private_key": null,
+                            "repository": null,
+                            "branch": null,
+                            "base_branch": null,
+                            "include_release_tools": null
+                        },
+                        "gitlab_config": {
+                            "url": null,
+                            "personal_access_token": null,
+                            "repository": null,
+                            "branch": null,
+                            "base_branch": null
+                        },
+                        "gmail_config": {
+                            "credentials_file": null,
+                            "token_file": null,
+                            "scopes": [
+                                null
+                            ]
+                        },
+                        "office365_config": {
+                            "client_id": null,
+                            "client_secret": null
+                        },
+                        "exa_search_config": {
+                            "exa_api_key": null
+                        },
+                        "google_search_config": {
+                            "google_api_key": null,
+                            "google_cse_id": null
+                        },
+                        "searchapi_config": {
+                            "searchapi_api_key": null
+                        },
+                        "serper_config": {
+                            "serper_api_key": null
+                        },
+                        "duckduckgo_config": {},
+                        "google_docs_config": {
+                            "client_id": null,
+                            "client_secret": null,
+                            "auth_uri": null,
+                            "token_uri": null,
+                            "redirect_uri": null,
+                            "actions": [],
+                            "document_id": null,
+                            "title": null,
+                            "text": null,
+                            "index": null,
+                            "replace_text": null,
+                            "new_text": null,
+                            "image_url": null,
+                            "table_rows": null,
+                            "table_columns": null,
+                            "limit": null
+                        },
+                        "custom_tool_config": {
+                            "name": null,
+                            "description": null,
+                            "input_schema": null,
+                            "code": null
+                        },
+                        "model": {
+                            "provider": "",
+                            "name": "gpt-4o-mini",
+                            "credentialId": null,
+                            "apiKey": "",
+                            "instanceName": "",
+                            "deploymentName": "",
+                            "apiVersion": "2025-01-01-preview",
+                            "baseUrl": "",
+                            "temperature": 0,
+                            "maxTokens": 256,
+                            "timeout": 60
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "goals": {
+                            "description": null
+                        },
+                        "verbose": null,
+                        "rag": {
+                            "enabled": null,
+                            "knowledge_base": {
+                                "document_id": null
+                            },
+                            "embedding_model": {
+                                "provider": null,
+                                "model_name": null,
+                                "api_key": null
+                            },
+                            "retrieval": {
+                                "top_k": null,
+                                "search_type": null
+                            }
+                        }
+                    },
+                    "rag": {
+                        "knowledge_base": {
+                            "document_id": null
+                        },
+                        "embedding_model": {
+                            "provider": null,
+                            "model_name": null,
+                            "api_key": null
+                        },
+                        "retrieval": {
+                            "top_k": null,
+                            "search_type": null
+                        },
+                        "llm": {
+                            "provider": null,
+                            "name": null,
+                            "apiKey": null,
+                            "instanceName": null,
+                            "deploymentName": null,
+                            "apiVersion": null,
+                            "baseUrl": null,
+                            "temperature": null,
+                            "maxTokens": null,
+                            "timeout": null,
+                            "credentialId": null
+                        },
+                        "prompt": {
+                            "system": null,
+                            "user": null
+                        },
+                        "memory": {
+                            "enabled": null,
+                            "type": null,
+                            "windowSize": null,
+                            "maxTokenLimit": null
+                        },
+                        "structuredOutput": {
+                            "enabled": null,
+                            "fields": []
+                        }
+                    },
+                    "guardrails": {
+                        "promptInjectionEnabled": null,
+                        "piiDetectionEnabled": null,
+                        "strategy": null,
+                        "selectAll": null,
+                        "obfuscate_email": null,
+                        "obfuscate_phone": null,
+                        "obfuscate_credit_card": null,
+                        "obfuscate_aadhaar": null,
+                        "obfuscate_pan": null,
+                        "obfuscate_passport": null,
+                        "obfuscate_driving_license": null,
+                        "obfuscate_voter_id": null,
+                        "obfuscate_inam_id": null,
+                        "action": null,
+                        "blockMessage": null,
+                        "passMessage": null
+                    },
+                    "ldap": {
+                        "code": null
+                    },
+                    "ldapCredentialId": null,
+                    "agentFlowName": "",
+                    "onEnterFn": null,
+                    "onInputFn": null,
+                    "onExitFn": null,
+                    "api": null,
+                    "email": null,
+                    "logic": null,
+                    "magic_code": null,
+                    "retries": null,
+                    "fallbackMessages": [],
+                    "slots": [
+                        {
+                            "slot": "three",
+                            "entity": "default.string",
+                            "required": true,
+                            "isList": false,
+                            "alwaysAsk": true,
+                            "persist": false
+                        }
+                    ],
+                    "trigger": [],
+                    "quickReplies": [],
+                    "messages": [
+                        {
+                            "message_id": "a0ff9cc8a50341958c5053921eabdfc3",
+                            "html": "resumed ",
+                            "json_message": "",
+                            "buttons": [],
+                            "lang": "en",
+                            "datepicker": {
+                                "disableFuture": false,
+                                "defaultView": "",
+                                "minDate": "",
+                                "maxDate": ""
+                            },
+                            "upload": {
+                                "accept": ""
+                            },
+                            "checkbox": [],
+                            "select": {
+                                "source": "",
+                                "slot": "",
+                                "options": [],
+                                "valueField": "v",
+                                "labelField": "l",
+                                "value": ""
+                            }
+                        }
+                    ],
+                    "isEnd": null
+                }
+            }
+        ],
+        "connections": [
+            {
+                "startNode": "start",
+                "endNode": "first_message",
+                "start": "start_output_1",
+                "end": "first_message_input",
+                "data": {
+                    "start_port_id": "start_output_1-right",
+                    "end_port_id": "first_message_input-left"
+                }
+            },
+            {
+                "startNode": "first_message",
+                "endNode": "second_message",
+                "start": "664cc04847754730ac27c35009aee27b",
+                "end": "second_message_input",
+                "data": {
+                    "start_port_id": "664cc04847754730ac27c35009aee27b-right",
+                    "end_port_id": "second_message_input-left"
+                }
+            },
+            {
+                "startNode": "second_message",
+                "endNode": "3",
+                "start": "5c12b853399a422d896b42135f097b1e",
+                "end": "3_input",
+                "data": {
+                    "start_port_id": "5c12b853399a422d896b42135f097b1e-right",
+                    "end_port_id": "3_input-right"
+                }
+            }
+        ]
+    },
+    "last_updated_by": "test_user"
+}
